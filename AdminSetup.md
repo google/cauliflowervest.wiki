@@ -7,7 +7,7 @@ Building Cauliflower Vest requires Apple's OS X 10.7 Lion or later, python 2.7, 
 Estimated Time: **1 minute**
 
 Cauliflower Vest is available for download via Git:
-  * git clone https://code.google.com/p/cauliflowervest/
+  * git clone https://github.com/google/cauliflowervest.git
 
 # Download and Install XCode
 
