@@ -16,7 +16,7 @@ To start out testing Cauliflower Vest, the easiest key storage solution is to pu
 
 Once you have populated the keys into your source, the permissions on your workstation's build directory should be appropriately restrictive to protect the keys. In addition, any other administrators that you grant access to your app will have access to the keys if they are even mildly creative, e.g. by using the App Engine interactive console to load Python modules and print the keys. App Engine admin tools also provide the ability to download the current source, though that can disabled in the Admin Console under Versions -> "permanently prohibit code downloads."
 
-However, for testing the default code key storage technique is enough. An example of how to generate some test keys to get started is available in the [Configuration](wiki/Configuration) document under the Server heading.
+However, for testing the default code key storage technique is enough. An example of how to generate some test keys to get started is available in the [Configuration](Configuration) document under the Server heading.
 
 # Key Storage Service
 
@@ -89,4 +89,4 @@ In this way you could define whatever key storage architecture you want to retri
 
 Note that our App Engine instances themselves are secure and other app instances or random Systems Administrators do not have access to your data or code. However some of the issues raised in this document may make it prohibitively difficult for you to store your recovery keys on App Engine, even though you wish to use the client. However if your site has a close 1:1 match between the App Engine maintainers and security personnel with access to recovery keys, then these issues are relatively moot.
 
-Please see the [DIYServer](wiki/DIYServer) wiki for more information about implementing your own server on your own resources. Assuming you deploy it to software and hardware you trust entirely, rolling your own DIY server would mitigate the key access issues presented in this doc.
+Please see the [DIYServer](DIYServer) wiki for more information about implementing your own server on your own resources. Assuming you deploy it to software and hardware you trust entirely, rolling your own DIY server would mitigate the key access issues presented in this doc.

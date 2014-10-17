@@ -11,7 +11,7 @@
 
   * Encrypts recovery keys before long-term storage in Datastore, decrypts only when retrieved.
     * Cryptography is handled by [Keyczar](http://code.google.com/p/keyczar/).
-    * For more information on how to securely host encryption keys, see [ServerKeys](wiki/ServerKeys).
+    * For more information on how to securely host encryption keys, see [ServerKeys](ServerKeys).
 
   * Restricts access to admin-defined groups of users. By default, the following groups are available:
     * ` front-line-support ` : can retrieve keys using the GUI client only, with no web UI access. Key owner email notifications are active.

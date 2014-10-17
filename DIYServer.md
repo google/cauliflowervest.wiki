@@ -2,7 +2,7 @@
 
 We strongly encourage you to use Google App Engine for the Cauliflower Vest service due to the usual benefits of cloud hosting platforms: scaleability, virtual instances, cost, etc. While we believe a cloud solution works best we understand it may not be possible for your organization to use Google App Engine. We welcome development on new escrow service solutions for general use platforms.
 
-You may wish to port the Cauliflower Vest server or write your own from scratch. This should be relatively simple since our server code is modular, small, and actually quite basic.  In general, it's simply a data storage getter/setter with ACLs and secure storage into a database with a simple schema. Please also see [this wiki](wiki/ServerBeneathTheSurface) for more server background info.
+You may wish to port the Cauliflower Vest server or write your own from scratch. This should be relatively simple since our server code is modular, small, and actually quite basic.  In general, it's simply a data storage getter/setter with ACLs and secure storage into a database with a simple schema. Please also see [this wiki](ServerBeneathTheSurface) for more server background info.
 
 # Details
 

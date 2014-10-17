@@ -59,7 +59,7 @@ Change the text within the triple quotation marks to be whatever you like.
 
 # Server
 
-**You may need to make some significant choices about how to secure your escrow service. Please review the [ServerKeys](wiki/ServerKeys) wiki for the full background on this topic.**
+**You may need to make some significant choices about how to secure your escrow service. Please review the [ServerKeys](ServerKeys) wiki for the full background on this topic.**
 
 To get started immediately for testing purposes, or to use the existing stored key code in the release, open the following file:
 > ` src/cauliflowervest/server/settings.py `

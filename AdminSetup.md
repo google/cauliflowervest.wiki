@@ -54,7 +54,7 @@ It is important that all tests pass before you continue.
 
 When all the tests pass, your Python installation is OK and you can proceed.
 
-See [Testing](wiki/Testing) for more details about the testing step.
+See [Testing](Testing) for more details about the testing step.
 
 # Obtain an App Engine instance
 
@@ -70,7 +70,7 @@ Estimated Time: **3-5 minutes**
 
 Estimated Time: **5 minutes**
 
-See the [Configuration](wiki/Configuration) wiki page for information about configuring your client and server.
+See the [Configuration](Configuration) wiki page for information about configuring your client and server.
 
 Once complete:
 
@@ -85,4 +85,4 @@ Once complete:
 
 Estimated Time: **1 minute**
 
-If you've completed the above, you're ready to package a client for deployment.  Please see [PackagingDeployableClient](wiki/PackagingDeployableClient) for more information.
+If you've completed the above, you're ready to package a client for deployment.  Please see [PackagingDeployableClient](PackagingDeployableClient) for more information.
