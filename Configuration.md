@@ -1,4 +1,4 @@
-Estimated Time: **2-5 minutes**
+Estimated Time: **5-10 minutes**
 
 All paths are from the top of the unrolled Cauliflower Vest tarball.
 
@@ -56,6 +56,22 @@ contact Tech Support if you are not sure.
 Change the text within the triple quotation marks to be whatever you like.
 
 **Note**: Below this string you will find a root CA certificate chain stored in a variable. Do **NOT** change this string unless if you really know what you are doing. The certificate chain protects your clients against SSL hijacking.
+
+Additionally you will see these three lines:
+
+```
+# These values must be filled in for authentication to work!
+OAUTH_CLIENT_ID = ''
+OAUTH_CLIENT_SECRET = ''
+```
+There are no default values; you must provide them in order for the client to be able to communicate correctly with the server.
+Open the [Google Developer's Console](https://console.developers.google.com/) and select the App Engine server application that you've set up for Cauliflower Vest.
+Open the "APIs & auth" section on the left, and the "Credentials" section under that.
+Create a new Client ID, for an installed application.
+If this is the first time, you must completely configure the consent screen which will be used for OAuth authentication, including at a minimum the application name and support email address.
+You'll see the Client ID and Client secret listed after the credential is correctly configured.
+The client ID will be a long value ending in `.apps.googleusercontent.com` while the secret will be a shorter random string.
+Both of these values must be set in the `client/settings.py` before building the client package.
 
 # Server
 
