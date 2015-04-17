@@ -44,7 +44,7 @@ Once untarring Cauliflower Vest, run:
 
 to build and run tests. Dependency problems will be shaken out in the beginning and should be automatically satisfied.
 
-Your build is unlikely to work until ` make test ` completes with all tests passing.  When all the tests pass, your Python installation is OK and you can proceed.
+Your build *will not work* until ` make test ` completes with all tests passing.  When all the tests pass, your Python installation is OK and you can proceed.
 
 ## Test Results
 
@@ -76,6 +76,9 @@ Once complete:
 
   1. Edit ` src/cauliflowervest/settings.py ` changing ` SUBDOMAIN ` and ` DOMAIN ` to match your App Engine application.
     * The ` create_gae_bundle.sh ` and ` appid_generator.py ` scripts will use these settings to update ` gae_bundle/app.yaml `, for App Engine deployment.
+  1. Using the [Google Developer's Console](https://console.developers.google.com/), in the "APIs & auth" / "Credentials" section, create a new Client ID for an installed application.
+     * The first time, it will be necessary to configure, at a minimum, an application name and support email into the consent screen for the App Engine app, *before* creating the Client ID.
+  1. Edit `src/cauliflowervest/client/settings.py` to fill in both `OAUTH_CLIENT_ID` and `OAUTH_CLIENT_SECRET` with the values generated via the developer's console.
   1. From the root directory, run ` make server_config ` to setup a source bundle for deployment to your App Engine instance. The bundle will include:
     * Symlinked ` pyasn1 ` and ` keyczar ` dependencies, which were downloaded during building and/or testing.
     * Symlinked Cauliflower Vest source, including your configured ` app.yaml `, base and server ` settings.py ` modules.
