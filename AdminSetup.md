@@ -1,6 +1,6 @@
 # Introduction
 
-Building Cauliflower Vest requires Apple's OS X 10.7 Lion or later, python 2.7, setuptools, and other third-party packages.
+Building Cauliflower Vest requires Apple's OS X 10.7 Lion or later, python 2.7, setuptools, [Bower](http://bower.io/) and other third-party packages.
 
 # Download Cauliflower Vest
 
