@@ -60,7 +60,7 @@ See [Testing](Testing) for more details about the testing step.
 
 Estimated Time: **3-5 minutes**
 
-  1. Download and install the latest App Engine SDK: http://code.google.com/appengine/downloads.html
+  1. Download and install the latest App Engine SDK: https://cloud.google.com/appengine/downloads?csw=1
     * If you're on a Mac, this will download a "launcher" bundle; make sure to install the command-line utilities when prompted on the first execution of the .app. If you skipped this and would like to later install the command-line utilities, you can click "GoogleAppEngineLauncher" -> "Make Symlnks..." in the OS X menu bar.
   1. Visit http://appengine.google.com and click **Create Application** to create a new application, taking note of the Application Identifier, appid, you chose.
     * It's highly recommended that you restrict access to your Google Apps domain under **Authentication Options**.

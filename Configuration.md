@@ -19,7 +19,7 @@ SUBDOMAIN = 'my-app-id'
 DOMAIN = 'appspot.com'
 ```
 
-If you wish to [host using your Google Apps domain](http://code.google.com/appengine/articles/domains.html) the DOMAIN settings must also change:
+If you wish to [host using your Google Apps domain](https://cloud.google.com/appengine/docs/python/console/using-custom-domains-and-ssl?csw=1) the DOMAIN settings must also change:
 
 ```
 SUBDOMAIN = 'my-app-id'

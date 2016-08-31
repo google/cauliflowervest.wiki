@@ -4,7 +4,7 @@ At some point support staff in your organization will need to retrieve recovery 
 
 # Quick Start Tips
 
-For admin users: Any Google Account with the [Developer or Owner](http://code.google.com/appengine/docs/adminconsole/roles.html) App Engine role will automatically be granted the ` REGULAR ` permissions set. These permissions are appropriate for admin users.
+For admin users: Any Google Account with the [Developer or Owner](https://cloud.google.com/appengine/docs/python/granting-project-access) App Engine role will automatically be granted the ` REGULAR ` permissions set. These permissions are appropriate for admin users.
 
 For normal users: There is a setting in ` server/settings.py ` named ` ALLOW_ALL_DOMAIN_USERS_TO_ESCROW `. If this value is set to ` True `, any user who is authenticated to App Engine with an account domain matching ` server/settings.py ` ` AUTH_DOMAIN ` may escrow a key, whether or not they have a CV user account, and regardless of whether their CV user account has the ` ESCROW ` permission.
 
@@ -65,10 +65,10 @@ u.put()
 print 'User successfully created!'
 ```
 
-This code snippet will update or create a new user and set their permissions as defined. The code could be adapted to obtain a user database from another source and populate user entries automatically. Consider the [urlfetch](http://code.google.com/appengine/docs/python/urlfetch/) API if you wish to retrieve user accounts from some source and populate accounts in bulk.
+This code snippet will update or create a new user and set their permissions as defined. The code could be adapted to obtain a user database from another source and populate user entries automatically. Consider the [urlfetch](https://cloud.google.com/appengine/docs/python/issue-requests?csw=1) API if you wish to retrieve user accounts from some source and populate accounts in bulk.
 
 Note that the App Engine 30 second transaction timeout will apply to any code you run in the interactive console. Processing a large number of users will require batching them, perhaps by making use of the information in the next section.
 
 ## Automation
 
-Look at the ` cauliflowervest/server/cron/group_sync.py ` code to see an example of how a cron can be used to pull user data from another source and update it on a timed interval defined by ` cauliflowervest/server/cron.yaml `. The App Engine cron API docs are [here](http://code.google.com/appengine/docs/python/config/cron.html).
+Look at the ` cauliflowervest/server/cron/group_sync.py ` code to see an example of how a cron can be used to pull user data from another source and update it on a timed interval defined by ` cauliflowervest/server/cron.yaml `. The App Engine cron API docs are [here](https://cloud.google.com/appengine/docs/python/config/cron?csw=1).

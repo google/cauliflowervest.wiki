@@ -1,16 +1,16 @@
 # Cauliflower Vest Server
 
-  * Runs on [Google App Engine](http://code.google.com/appengine/).
+  * Runs on [Google App Engine](https://cloud.google.com/appengine/).
     * Hosted entirely on Google's servers.
     * Scales up and down to meet the demands of any enterprise.
     * Globally accessible using any Internet connection and supports SSL.
-    * Google Account [ClientLogin](http://code.google.com/apis/accounts/docs/AuthForInstalledApps.html) authentication.
+    * Google Account [ClientLogin](https://developers.google.com/identity/protocols/AuthForInstalledApps?csw=1) authentication.
 
   * Uses python2.7 App Engine runtime.
     * This runtime natively offers libraries such as PyCrypto.
 
   * Encrypts recovery keys before long-term storage in Datastore, decrypts only when retrieved.
-    * Cryptography is handled by [Keyczar](http://code.google.com/p/keyczar/).
+    * Cryptography is handled by [Keyczar](https://github.com/google/keyczar).
     * For more information on how to securely host encryption keys, see [ServerKeys](ServerKeys).
 
   * Restricts access to admin-defined groups of users. By default, the following groups are available:

@@ -18,7 +18,7 @@ App Engine is a public web application hosting platform that runs entirely on Go
     * Automatic replication, failover, etc. and thus highly available.
   * 99.5% uptime SLA
     * High-replication Datastore also means no downtime during maintenance.
-    * For more, view the [official SLA](http://code.google.com/appengine/sla.html)
+    * For more, view the [official SLA](https://cloud.google.com/appengine/sla?csw=1)
   * Admin Console
     * Logs: view web requests, application logs, etc.
     * Quotas: measure and project application hosting costs.
@@ -37,4 +37,4 @@ Anyone with a Google Account can create an App Engine instance and have an appli
 A free instance is likely sufficient for testing and potentially even for small enterprise application deployments.  For larger deployments, if you would prefer to be covered by the App Engine SLA, etc., you must enable billing on each instance in the Billing Settings section of the Admin Console.
 Is there more to learn?
 
-The above is all you should need to know to get going, but to learn more visit the [official App Engine page](http://code.google.com/appengine/) or read the official [official FAQ](http://code.google.com/appengine/kb).
+The above is all you should need to know to get going, but to learn more visit the [official App Engine page](https://cloud.google.com/appengine/).
