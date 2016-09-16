@@ -68,7 +68,7 @@ main() {
 
   if [ -f ${BINARY} ]; then
     cd /tmp
-    su ${1} -c ${BINARY}
+    ${BINARY} --username ${1}
     BINARY_EXIT=${?}
     log "Cauliflower Vest exited with ${BINARY_EXIT}"
   else
