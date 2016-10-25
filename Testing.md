@@ -1,6 +1,6 @@
 # Overview
 
-Cauliflower Vest source includes unit and integration tests written with [pymox](https://github.com/glasser/pymox).
+Cauliflower Vest source includes unit and integration tests.
 
 # Run Tests
 
