@@ -57,13 +57,20 @@ Change the text within the triple quotation marks to be whatever you like.
 
 **Note**: Below this string you will find a root CA certificate chain stored in a variable. Do **NOT** change this string unless if you really know what you are doing. The certificate chain protects your clients against SSL hijacking.
 
-Additionally you will see these three lines:
+Additionally you will see these lines:
 
 ```
-# These values must be filled in for authentication to work!
-OAUTH_CLIENT_ID = ''
+# must be filled in for authentication to work!
 OAUTH_CLIENT_SECRET = ''
 ```
+
+and
+```
+# must be filled in for authentication to work!
+OAUTH_CLIENT_ID = ''
+```
+in `src/cauliflowervest/settings.py`
+
 There are no default values; you must provide them in order for the client to be able to communicate correctly with the server.
 Open the [Google Developer's Console](https://console.developers.google.com/) and select the App Engine server application that you've set up for Cauliflower Vest.
 Open the "APIs & auth" section on the left, and the "Credentials" section under that.
