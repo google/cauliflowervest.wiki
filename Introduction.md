@@ -21,6 +21,5 @@ The following wikis provide more background information on how Cauliflower Vest 
 
 The following wikis provide additional information suitable for those wishing to adapt our stock Cauliflower Vest offering into some other form:
 
-  1. [csfde](Csfde) - how csfde works
   1. [ServerKeys](ServerKeys) - consider security and storage of the keys used to encrypt escrowed recovery keys
   1. [DIYServer](DIYServer) - how one might implement their own Cauliflower Vest-compatible server

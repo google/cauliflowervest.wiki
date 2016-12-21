@@ -15,8 +15,17 @@ This is also called a "license plate" recovery key, and is the code that lets yo
 
 # Why not FileVaultMaster.keychain?
 
-Currently, Apple recommends using a keychain named [FileVaultMaster.keychain](http://support.apple.com/kb/HT5077) for an encryption key for enterprise use.
+Currently, Apple recommends using a keychain named [FileVaultMaster.keychain](http://support.apple.com/kb/HT5077)
+for an encryption key for enterprise use.
 
-This single keychain is a large security issue. First, once it's set, you can't rotate the private key. This means that anyone that gets a copy of the FileVaultMaster.keychain and password--like a help desk tech that needs to assist a user--will have access to the encrypted disk forever. You'd need to decrypt and re-encrypt the machine in order to combat this. This problem is amplified greatly if one uses the same FileVaultMaster.keychain for all of their machines in the enterprise.
+This single keychain is a large security issue. First, once it's set, you can't
+rotate the private key. This means that anyone that gets a copy of the
+FileVaultMaster.keychain and password--like a help desk tech that needs to
+assist a user--will have access to the encrypted disk forever. You'd need to
+decrypt and re-encrypt the machine in order to combat this. This problem is
+amplified greatly if one uses the same FileVaultMaster.keychain for all of their
+machines in the enterprise.
 
-Instead, Cauliflower Vest uses a unique recovery key per machine.  This could have been implemented by using a unique FileVaultMaster.keychain per machine, or using the already-unique "license plate" recovery keys.  The latter was chosen as implementation was simpler in [csfde](Csfde).
+Instead, Cauliflower Vest uses a unique recovery key per machine.
+This could have been implemented by using a unique FileVaultMaster.keychain per
+machine, or using the already-unique "license plate" recovery keys.
