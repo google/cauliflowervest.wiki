@@ -31,5 +31,4 @@ for KEY_NAME in provisioning luks duplicity bitlocker filevault; do
     --role roles/cloudkms.cryptoKeyEncrypterDecrypter
 done
 ```
-3. (Your App Engine service account has to be able access the API.)[https://cloud.google.com/kms/docs/iam]
-
+3. [Your App Engine service account has to be able access the API.](https://cloud.google.com/kms/docs/iam)
