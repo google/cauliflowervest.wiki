@@ -13,19 +13,17 @@ fi
 # constants from cloud_kms.py
 KEYRING_NAME="keyring2"
 
-gcloud components repositories add \
-    https://storage.googleapis.com/cloudkms-eap-resources/gcloud/components-2.json
 gcloud components update alpha beta -q
 gcloud auth login -q
 
-gcloud alpha kms keyrings create $KEYRING_NAME
+gcloud kms keyrings create $KEYRING_NAME
 
 for KEY_NAME in provisioning luks duplicity bitlocker filevault; do
-  gcloud alpha kms cryptokeys create $KEY_NAME \
+  gcloud kms keys create $KEY_NAME \
     --keyring $KEYRING_NAME \
     --purpose encryption
 
-  gcloud alpha kms cryptokeys add-iam-policy-binding \
+  gcloud kms keys add-iam-policy-binding \
     $KEY_NAME --keyring $KEYRING_NAME \
     --member serviceAccount:$APPENGINE_SERVICE_ACCOUNT \
     --role roles/cloudkms.cryptoKeyEncrypterDecrypter
