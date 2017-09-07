@@ -30,3 +30,4 @@ for KEY_NAME in provisioning luks duplicity bitlocker filevault; do
 done
 ```
 3. [Your App Engine service account has to be able access the API.](https://cloud.google.com/kms/docs/iam)
+4. change DEFAULT_CRYPTO_BACKEND to 'envelope_cloud_kms' in cauliflowervest/server/settings.py

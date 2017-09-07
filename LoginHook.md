@@ -1,14 +1,21 @@
 # Introduction
 
-To enforce encryption compliance on your Mac workstations  you will likely want to execute Cauliflower Vest as part of the user's login steps, perhaps by using a login hook.
+To enforce encryption compliance on your Mac workstations  you will likely want
+to execute Cauliflower Vest as part of the user's login steps, perhaps by using
+a login hook.
 
-To view more general information about login hooks, please refer to [Apple login hook documentation](http://support.apple.com/kb/HT2420).
+To view more general information about login hooks, please refer to
+[Apple login hook documentation](http://support.apple.com/kb/HT2420).
 
 # Example Solution
 
-This login hook serves as an example of one way you may wish to approach enforcement. It currently checks for any encrypted partition on the disk, rather than a specific partition (such as the boot partition).
+This login hook serves as an example of one way you may wish to approach
+enforcement. It currently checks for any encrypted partition on the disk,
+rather than a specific partition (such as the boot partition).
 
-Note: You will ultimately want to make modifications to this script.  As is, a local account named ` YOUR_LOCAL_ADMIN_ACCOUNT ` is able to login without being forced to encrypt.
+Note: You will ultimately want to make modifications to this script.
+As is, a local account named ` YOUR_LOCAL_ADMIN_ACCOUNT ` is able to login
+without being forced to encrypt.
 
 ```
 

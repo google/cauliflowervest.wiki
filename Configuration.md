@@ -6,7 +6,7 @@ All paths are from the top of the unrolled Cauliflower Vest tarball.
 
 Edit the following file:
 
-` src/cauliflowervest/settings.py `
+`cauliflowervest/settings.py `
 
 Replace the SUBDOMAIN string value with your application identifier.
 
@@ -30,7 +30,7 @@ DOMAIN = 'example.com'
 
 Edit the following file:
 
-` src/cauliflowervest/client/settings.py `
+`cauliflowervest/client/settings.py `
 
 There is a large string named called INTRO\_TEXT which you should edit to send the appropriate message to your users when they are first introduced to Cauliflower Vest. Edit this text to say whatever you want. Whether text markup (e.g. html) is supported is unknown.
 
@@ -69,34 +69,47 @@ and
 # must be filled in for authentication to work!
 OAUTH_CLIENT_ID = ''
 ```
-in `src/cauliflowervest/settings.py`
+in `cauliflowervest/settings.py`
 
-There are no default values; you must provide them in order for the client to be able to communicate correctly with the server.
-Open the [Google Developer's Console](https://console.developers.google.com/) and select the App Engine server application that you've set up for Cauliflower Vest.
-Open the "APIs & auth" section on the left, and the "Credentials" section under that.
+There are no default values; you must provide them in order for the client to be
+able to communicate correctly with the server. Open the
+[Google Developer's Console](https://console.developers.google.com/) and select
+the App Engine server application that you've set up for Cauliflower Vest.
+Open the "APIs & auth" section on the left, and the "Credentials" section under
+that.
+
 Create a new Client ID, for an installed application.
-If this is the first time, you must completely configure the consent screen which will be used for OAuth authentication, including at a minimum the application name and support email address.
-You'll see the Client ID and Client secret listed after the credential is correctly configured.
-The client ID will be a long value ending in `.apps.googleusercontent.com` while the secret will be a shorter random string.
-Both of these values must be set in the `client/settings.py` before building the client package.
+
+If this is the first time, you must completely configure the consent screen
+which will be used for OAuth authentication, including at a minimum the
+application name and support email address.
+You'll see the Client ID and Client secret listed after the credential is
+correctly configured.
+The client ID will be a long value ending in `.apps.googleusercontent.com` while
+the secret will be a shorter random string.
+Both of these values must be set in the `client/settings.py` before building the
+client package.
 
 # Server
 
-**You may need to make some significant choices about how to secure your escrow service. Please review the [ServerKeys](ServerKeys) wiki for the full background on this topic.**
+**You may need to make some significant choices about how to secure your escrow
+service. Please review the [ServerKeys](ServerKeys) wiki for the full background
+on this topic.**
 
-To get started immediately for testing purposes, or to use the existing stored key code in the release, open the following file:
-> ` src/cauliflowervest/server/settings.py `
+To get started immediately for testing purposes, or to use the existing stored
+key code in the release, open the following file:
+> `cauliflowervest/server/settings.py `
 
 Edit the following structure:
 
 ```
 DEMO_KEYS = [
     {'versionNumber': 1,
-     'aesKeyString': base64.urlsafe_b64encode('16_byte_string__'),        
+     'aesKeyString': base64.urlsafe_b64encode('16_byte_string__'),
      'aesKeySize': 128,
      'hmacKeyString': base64.urlsafe_b64encode(
          '32_byte_string_bbbbbbbbbbbbbbbbb'),
-     'hmacKeySize': 256, 
+     'hmacKeySize': 256,
      'status': 'PRIMARY',
     },
 ]
@@ -104,24 +117,33 @@ DEMO_KEYS = [
 
 ### aesKeyString
 
-The dictionary key aesKeyString expects to have a value in base64 string format. Supply the base64 encode function a string which is which is 16 bytes (aesKeySize = 128 bits) long.
+The dictionary key aesKeyString expects to have a value in base64 string format.
+Supply the base64 encode function a string which is which is 16 bytes
+(aesKeySize = 128 bits) long.
 
 If you just want to get started, you could obtain a value from the following:
 
-` dd if=/dev/random bs=1k count=1 | md5 | cut -c 1-16 `
+`dd if=/dev/random bs=1k count=1 | md5 | cut -c 1-16 `
 
-Use the partial md5 output string as the input parameter to the base64 encode method.
+Use the partial md5 output string as the input parameter to the base64 encode
+method.
 
-**Note that this is NOT best practice** for key generation and you should use appropriate, cryptographically secure tools instead. Use these methods only to make a test configuration.
+**Note that this is NOT best practice** for key generation and you should use
+appropriate, cryptographically secure tools instead. Use these methods only to
+make a test configuration.
 
 ### hmacKeyString
 
-The hmacKeyString also expects to have a value in base64 string format. Supply the urlsafe\_b64encode function a string which is 32 bytes (hmacKeySize = 256 bits) long.
+The hmacKeyString also expects to have a value in base64 string format.
+Supply the urlsafe\_b64encode function a string which is 32 bytes
+(hmacKeySize = 256 bits) long.
 
 If you just want to get started, again you could obtain a value by doing:
 
-` dd if=/dev/random bs=1k count=1 | md5 `
+`dd if=/dev/random bs=1k count=1 | md5 `
 
 Use the md5 output string as the input parameter to the base64 encode method.
 
-**Note that this is NOT best practice** for key generation and you should use appropriate, cryptographically secure tools instead. Use these methods only to make a test configuration.
+**Note that this is NOT best practice** for key generation and you should use
+appropriate, cryptographically secure tools instead. Use these methods only to
+make a test configuration.
