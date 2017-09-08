@@ -41,6 +41,8 @@ Note: This section is subject to change in a imminent release.
 
 Estimated Time: **1-5 minutes**
 
+> pip install pycrypto pillow
+
 Once untarring Cauliflower Vest, run:
 
 > `bazel test cauliflowervest:all_smoke_tests`
