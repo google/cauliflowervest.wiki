@@ -78,9 +78,6 @@ Once complete:
 
   1. Edit ` cauliflowervest/settings.py ` changing ` SUBDOMAIN ` and ` DOMAIN `
      to match your App Engine application.
-    FIXME(maximermilov)
-    * The ` create_gae_bundle.sh ` and ` appid_generator.py ` scripts will use
-      these settings to update ` gae_bundle/app.yaml `, for App Engine deployment.
   2. Using the [Google Developer's Console](https://console.developers.google.com/),
      in the "APIs & auth" / "Credentials" section, create a new Client ID for an
      installed application.
@@ -91,7 +88,7 @@ Once complete:
      with the values generated via the developer's console.
   4. Edit `cauliflowervest/settings.py` to fill in `OAUTH_CLIENT_ID` with the
      values generated via the developer's console.
-  5. From the root directory, run `bazel run cauliflowervest/server:main.deploy`
+  5. From the root directory, run `bazel run cauliflowervest/server:main.deploy -- YOUR_APP_ID`
      to deploy to App Engine.
 
 # Packaging a Deployable Client
