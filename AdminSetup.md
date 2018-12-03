@@ -88,7 +88,7 @@ Once complete:
      with the values generated via the developer's console.
   4. Edit `cauliflowervest/settings.py` to fill in `OAUTH_CLIENT_ID` with the
      values generated via the developer's console.
-  5. From the root directory, run `bazel run cauliflowervest/server:main.deploy -- YOUR_APP_ID`
+  5. From the root directory, run `bazel run cauliflowervest/server:main.deploy -- --project=YOUR_APP_ID`
      to deploy to App Engine.
 
 # Packaging a Deployable Client
